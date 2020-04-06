@@ -1,5 +1,5 @@
 # MePhIT штатная работа
-### [English version]()
+### [English version](https://github.com/s4rduk4r/MePhit/wiki/MePhIT-normal-workflow-(english))
 
 ## Перед тем как начать (если Вы хостите бота)
 Вам необходимо создать файл `settings.json` в корневой папке бота. Структура файла представлена ниже:
