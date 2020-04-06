@@ -125,39 +125,52 @@ Set server-specific language setting.
 ***
 
 ## Class organization
-### `class start`
-**Syntax:** 
+### `class start` - start a class
+**Syntax:** `class start [class_duration] [time_before_the_break] [break_duration] [notify_before_class_end]`
 
 **Arguments:** 
+`class_duration` - Class duration in minutes. Default is 150.
+
+`time_before_the_break` - Time before the *break start* event in minutes. Default is 60.
+
+`break_duration` - Time between *break start* and *break over* events in minutes. Default is 15.
+
+`notify_before_class_end` - Amount of time before the *class end* event in minutes. Default is 5.
 
 **Description:**
+Issues bot to make a class events schedule out of *class start*, *break start*, *break over*, *notify about the ending class*, *class end* and start the class timer. The bot will send the messages corresponding to each event type. The minimum amount of time known to class timer is a minute. Every time durations and spans are in minutes.
 
 ***
 
-### `class stop`
-**Syntax:** 
+### `class stop` - stop the class
+**Syntax:** `class start`
 
-**Arguments:** 
+**Arguments:** None
 
 **Description:**
+Stop the class before the schedule. Triggers *class end* event.
 
 ***
 
-### `class break`
-**Syntax:** 
+### `class break` - schedule a break
+**Syntax:** `class break`
 
-**Arguments:** 
+**Arguments:** None
 
 **Description:**
+Schedules a break in the next minute and forces to reschedule the events between the previously unscheduled *break start*, *break over* events and *class over* event. If there's enought of time, then another break(s) can occur before the class ends.
 
 ***
 
-### `class list`
-**Syntax:** 
+### `class list` - form a student's list
+**Syntax:** `class list [channel]`
 
-**Arguments:** 
+**Arguments:**
+
+`channel` - Text #channel where the student's list will be sent
 
 **Description:**
+Forms a student's list out of the `@student` role server members. If such member is either offline or invisible, then bot treats him/her as being absent. Otherwise bot treats student as beign present.
 
 ***
 
