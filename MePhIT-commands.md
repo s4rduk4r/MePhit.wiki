@@ -1,4 +1,11 @@
 # MePhIT commands
+- [Help](#Help)
+- [Message manipulation](#message-manipulation)
+- [Server organization](#server-organization)
+- [Server setup](#server-setup)
+- [Class organization](#class-organization)
+- [MyTest commands](#mytest-commands)
+
 ## Help
 ### `help` - Get help on what commands are available.
 **Syntax:** `help` [cmd]
@@ -10,6 +17,7 @@
 **Description:**
 Gives a brief help on what commands are available. If you need to get more detail on specific command, then you have to type `help cmd`, where `cmd` is the command at question. You can even apply `help` to `help` itself.
 
+[Back](#mephit-commands)
 ***
 
 ## Message manipulation
@@ -93,6 +101,8 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 **Description:**
 Acts in the same way as a `say` command, but the message is prependent with the ❗️ emoji
 
+[Back](#mephit-commands)
+
 ***
 
 ## Server organization
@@ -110,6 +120,8 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 - Creates role for teacher `@teacher`
 - Forbids role `@everyone` to change nickname on the server. It's done to prevent students to get random names and keep their names in accordance to the  group list
 
+[Back](#mephit-commands)
+
 ***
 
 ## Server setup
@@ -121,6 +133,8 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 
 **Description:**
 Set server-specific language setting.
+
+[Back](#mephit-commands)
 
 ***
 
@@ -171,6 +185,8 @@ Schedules a break in the next minute and forces to reschedule the events between
 
 **Description:**
 Forms a student's list out of the `@student` role server members. If such member is either offline or invisible, then bot treats him/her as being absent. Otherwise bot treats student as beign present.
+
+[Back](#mephit-commands)
 
 ***
 
@@ -229,5 +245,7 @@ Relative filepath for the `filepath-to-mytest-file` argument can be taken from t
 Delete temporary test channels and their category. 
 
 **Note:** bot will delete only the last created temporary test channels. So if you have other temporary test channels left you'll have to manually delete them.
+
+[Back](#mephit-commands)
 
 ***
