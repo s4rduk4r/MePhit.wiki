@@ -125,7 +125,7 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 ***
 
 ## Server setup
-### `set` - set server-specific language setting
+### `set lang` - set server-specific language setting
 **Syntax:** `set lang [language_string]`
 
 **Arguments:**
@@ -133,6 +133,15 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 
 **Description:**
 Set server-specific language setting.
+
+### `set timezone` - set server-specific timezone
+**Syntax:** `set timezone [timezone_name]`
+
+**Arguments:**
+`timezone_name` - Timezone display name. *Optional* argument
+
+**Description:**
+Set server-specific timezone setting. To get all available timezones execute the command without arguments.
 
 [Back](#mephit-commands)
 
