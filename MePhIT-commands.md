@@ -106,8 +106,8 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 ***
 
 ## Server organization
-### `setup` - organize server
-**Syntax:** `setup`
+### `setup all` - organize server
+**Syntax:** `setup all`
 
 **Arguments:** None
 
@@ -116,6 +116,28 @@ Acts in the same way as a `say` command, but the message is prependent with the 
 - Creates uncategorized channels `#rules`, `#info`
 - Creates category `Class` with text channels `#chat`, `#submit-your-work-here` and voice channel `Common`
 - Creates category `Bot controls` with a private text channel `#commands`
+- Creates role for students `@student`, `@group-leader`
+- Creates role for teacher `@teacher`
+- Forbids role `@everyone` to change nickname on the server. It's done to prevent students to get random names and keep their names in accordance to the  group list
+
+### `setup channels` - create server channels
+**Syntax:** `setup channels`
+
+**Arguments:** None
+
+**Description:**
+
+- Creates uncategorized channels `#rules`, `#info`
+- Creates category `Class` with text channels `#chat`, `#submit-your-work-here` and voice channel `Common`
+- Creates category `Bot controls` with a private text channel `#commands`
+
+### `setup roles` - create server roles
+**Syntax:** `setup roles`
+
+**Arguments:** None
+
+**Description:**
+
 - Creates role for students `@student`, `@group-leader`
 - Creates role for teacher `@teacher`
 - Forbids role `@everyone` to change nickname on the server. It's done to prevent students to get random names and keep their names in accordance to the  group list
