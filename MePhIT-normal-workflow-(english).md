@@ -12,6 +12,7 @@ You'll need to create a `settings.json` file in bot root folder. The structure o
   "emoji_success": ":white_check_mark:",
   "emoji_fail": ":x:",
   "mytest_folder": "mytest/tests",
+  "server_settings_folder" : "servers",
   "localization_folder": "localization",
   "localization": [
     "ru_RU",
@@ -27,6 +28,7 @@ The value meanings are:
 - *emoji_success* is a reaction emoji that bot will respond with to successfully executed command
 - *emoji_fail* is a reaction emoji that bot will respond with to a failed command
 - *mytest_folder* is a root folder for the compiled MyTest test files
+- *server_settings_folder* is a root folder for the server-specific settings
 - *localization_folder* is a folder with localization strings files
 - *localization* enumeration of which localization strings should be loaded
 - *language* is a default language set
