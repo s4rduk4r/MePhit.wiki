@@ -47,9 +47,10 @@ The value meanings are:
 ## Setup bot
 1. Make the bot join your server
 2. After the bot has successfully joined your server set server language with `set lang <language>` command. For now the supported strings are 'ru', 'en'
+3. Set server timezone with `set tz <timezone>` command. To get all available timezones use `set tz` command without any arguments.
 
 ## Server organization
-3. Create channels and roles by executing `setup` command
+3. Create channels and roles by executing `setup all` command
 4. Invite students to your server and assign them `@students` role. Make group leader with `@group-leader` role. This role doesn't have any privileges to the `@students` but helps highlight group leader with a color.
 5. Assign yourself `@teacher` role. This will give your account a color and will separate you from the students.
 
