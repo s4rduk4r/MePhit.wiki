@@ -10,18 +10,6 @@
   "proxy_settings": "",
   "emoji_success": ":white_check_mark:",
   "emoji_fail": ":x:",
-  "emoji_answer": [
-    ":zero:",
-    ":one:",
-    ":two:",
-    ":three:",
-    ":four:",
-    ":five:",
-    ":six:",
-    ":seven:",
-    ":eight:",
-    ":nine:"
-  ],
   "mytest_folder": "mytest/tests",
   "localization_folder": "localization",
   "localization": [
