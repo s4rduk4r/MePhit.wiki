@@ -11,18 +11,6 @@ You'll need to create a `settings.json` file in bot root folder. The structure o
   "proxy_settings": "",
   "emoji_success": ":white_check_mark:",
   "emoji_fail": ":x:",
-  "emoji_answer": [
-    ":zero:",
-    ":one:",
-    ":two:",
-    ":three:",
-    ":four:",
-    ":five:",
-    ":six:",
-    ":seven:",
-    ":eight:",
-    ":nine:"
-  ],
   "mytest_folder": "mytest/tests",
   "localization_folder": "localization",
   "localization": [
@@ -38,7 +26,6 @@ The value meanings are:
 - *proxy_settings* is a http-proxy string
 - *emoji_success* is a reaction emoji that bot will respond with to successfully executed command
 - *emoji_fail* is a reaction emoji that bot will respond with to a failed command
-- *emoji_answer* is a reaction emoji set for the test answers
 - *mytest_folder* is a root folder for the compiled MyTest test files
 - *localization_folder* is a folder with localization strings files
 - *localization* enumeration of which localization strings should be loaded
