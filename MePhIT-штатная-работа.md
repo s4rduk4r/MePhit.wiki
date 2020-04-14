@@ -11,6 +11,7 @@
   "emoji_success": ":white_check_mark:",
   "emoji_fail": ":x:",
   "mytest_folder": "mytest/tests",
+  "server_settings_folder" : "servers",
   "localization_folder": "localization",
   "localization": [
     "ru_RU",
@@ -26,6 +27,7 @@
 - *emoji_success* - эмодзи-реакция, которым бот будет реагировать на сообщения с командой в случае её успешного выполнения
 - *emoji_fail* - эмодзи-реакция, которым бот будет реагировать на сообщения с командой в случае её отказа
 - *mytest_folder* - корневая папка откомпилированных MyTest-файлов
+- *server_settings_folder* - корневая папка для хранения настроек серверов
 - *localization_folder* - папка с файлами локализации
 - *localization* - перечисление загружаемых строк локализации
 - *language* - язык локализации по-умолчанию
